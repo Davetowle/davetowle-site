@@ -18,6 +18,11 @@ a{color:#111}a:hover{color:#B3261E}
 .listen{margin:16px 0 0;font-size:20px;font-style:italic;display:flex;flex-wrap:wrap;gap:6px 18px}
 @media (min-width:820px){.pod.l{padding-right:40px}.pod.r{padding-left:40px;border-left:1px solid #B9B1A2}}
 .rm8-text{padding:72px 24px 80px}.rm8-banner{display:none}.rm8-banner img{display:block;width:100%;height:auto;max-width:1600px;margin:0 auto}@media (min-width:900px){.rm8-banner{display:block}.rm8-text{display:none!important}}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+.shots figure{margin:0}.shots img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.shots .wide{grid-column:1/-1}.shots .wide img{aspect-ratio:1280/795}
+.shots figcaption{margin-top:8px;font-size:17px;line-height:1.3;font-style:italic;color:#555049}
+@media (min-width:820px){.shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px}.shots .wide{grid-column:span 2;display:flex;flex-direction:column}.shots .wide img{aspect-ratio:auto;flex:1 1 0;min-height:0}}
 </style></head><body>
 <header class="top" style="border-bottom:1px solid #111">
 <nav aria-label="Main" class="c bc" style="padding:18px 24px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 32px;font-weight:500;font-size:19px;letter-spacing:.04em">
@@ -86,6 +91,20 @@ a{color:#111}a:hover{color:#B3261E}
 <li>Pan American Games</li>
 <li>Zwift Racing League</li>
 </ul>
+</div></div></section>
+
+<section id="photos" aria-label="Photos" style="padding:0 24px 80px">
+<div class="c">
+<h2 class="bc" style="margin:0 0 28px;font-weight:800;font-size:clamp(48px,5.5vw,76px);line-height:.9;border-bottom:2px solid #111;padding-bottom:18px">At the races</h2>
+<div class="shots">
+<figure class="wide"><img src="mic-california.jpg" alt="Dave Towle interviewing the race leader on stage at the 2014 Tour of California" loading="lazy"><figcaption>With the race leader at the Tour of California, 2014</figcaption></figure>
+<figure class=""><img src="mic-hushovd.jpg" alt="Dave Towle interviewing Thor Hushovd at the Tour of Missouri" loading="lazy"><figcaption>Thor Hushovd, Tour of Missouri</figcaption></figure>
+<figure class=""><img src="mic-night-crit.jpg" alt="Dave Towle interviewing a rider after a night race, surrounded by cameras" loading="lazy"><figcaption>Post-race interview under the lights</figcaption></figure>
+<figure class="wide"><img src="mic-missouri.jpg" alt="Dave Towle interviewing a rider in front of the crowd at the Tour of Missouri" loading="lazy"><figcaption>In front of the crowd at the Tour of Missouri</figcaption></figure>
+<figure class="wide"><img src="mic-phil.jpg" alt="Dave Towle on stage with two other announcers at the 2006 Tour de Georgia" loading="lazy"><figcaption>On stage at the Tour de Georgia, 2006</figcaption></figure>
+<figure class=""><img src="mic-james-brown.jpg" alt="Dave Towle on stage with James Brown" loading="lazy"><figcaption>On stage with James Brown</figcaption></figure>
+<figure class=""><img src="mic-usa-pro.jpg" alt="Dave Towle at the 2012 USA Pro Challenge holding a London 2012 gold medal" loading="lazy"><figcaption>USA Pro Challenge, 2012, with a London gold medal</figcaption></figure>
+<figure class="wide"><img src="mic-sbt.jpg" alt="Dave Towle with the RFRJ group at SBT GRVL" loading="lazy"><figcaption>With the RFRJ crew at SBT GRVL</figcaption></figure>
 </div></div></section>
 
 <section id="podcasts" style="padding:24px 24px 88px">
