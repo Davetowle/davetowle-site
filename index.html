@@ -27,8 +27,12 @@ a{color:#111}a:hover{color:#B3261E}
 @media (min-width:820px){.shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px}.shots .wide{grid-column:span 2;display:flex;flex-direction:column}.shots .wide img{aspect-ratio:auto;flex:1 1 0;min-height:0}}
 .navl{display:flex;flex-wrap:wrap;gap:24px}
 .book{display:inline-flex;align-items:center;min-height:56px;margin-top:26px;padding:0 30px;background:#B3261E;color:#fff;font-weight:700;font-size:26px;letter-spacing:.04em;text-decoration:none}.book:hover{background:#111;color:#fff}
-@media (max-width:600px){.listen{align-items:center;gap:0 18px}.navl{width:100%;justify-content:space-between;gap:0 10px;font-size:18px}.navl a,.listen a,#contact a{display:inline-flex;align-items:center;min-height:40px}}
-.story p{margin:0 0 18px;font-size:21px;line-height:1.5}.story p:last-child{margin-bottom:0}
+@media (max-width:600px){.top nav{padding:18px 16px 10px!important;gap:4px 12px!important}.listen{align-items:center;gap:0 18px}.navl{width:100%;justify-content:space-between;gap:0 8px;font-size:17px;letter-spacing:.02em}.navl a,.listen a,#contact a{display:inline-flex;align-items:center;min-height:40px}}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.card{display:flex;gap:18px;text-decoration:none;padding-bottom:22px;border-bottom:1px solid #B9B1A2}.card:last-child{border-bottom:0;padding-bottom:0}
+.pic{flex:0 0 112px;display:block;position:relative;height:140px}.pic img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}.yr{display:flex;align-items:center;justify-content:center;background:#111;color:#F2EEE5;font-weight:800;font-size:54px;letter-spacing:-.01em}
+.ct{flex:1 1 0;min-width:0;display:flex;flex-direction:column}.cn{font-weight:700;font-size:17px;letter-spacing:.06em;color:#B3261E}.ch{margin-top:4px;font-weight:800;font-size:29px;line-height:.96}.cx{margin-top:8px;font-size:18px;line-height:1.35}.cr{margin-top:8px;font-size:18px;font-style:italic;text-decoration:underline;text-underline-offset:4px}
+@media (min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 32px}.card{flex-direction:column;gap:16px;border:0;padding:0}.pic{flex:0 0 auto;height:auto;aspect-ratio:4/5}.yr{font-size:120px}.ch{font-size:36px}.cn{font-size:19px}.cx{font-size:19px}.cr{font-size:19px}}@media (min-width:1000px){.cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}}
 .press{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
 .press figure{margin:0;padding-left:18px;border-left:4px solid #B3261E}.press blockquote{margin:0;font-size:24px;line-height:1.25}
 .press figcaption{margin-top:8px;font-size:17px;line-height:1.3;font-style:italic;color:#555049}.press figcaption a{color:#555049}
@@ -37,7 +41,7 @@ a{color:#111}a:hover{color:#B3261E}
 <header class="top" style="border-bottom:1px solid #111">
 <nav aria-label="Main" class="c bc" style="padding:18px 24px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 32px;font-weight:500;font-size:19px;letter-spacing:.04em">
 <a href="#top" style="font-weight:800;font-size:24px">Dave Towle</a>
-<div class="navl"><a href="#announcing">Announcing</a><a href="#podcasts">Podcasts</a><a href="#rowerm8" style="text-transform:none">rowerM8</a><a href="#contact">Book Dave</a></div>
+<div class="navl"><a href="#announcing">Announcing</a><a href="#stories">Stories</a><a href="#podcasts">Podcasts</a><a href="#rowerm8" style="text-transform:none">rowerM8</a><a href="#contact">Book Dave</a></div>
 </nav></header>
 <aside aria-label="Next race" style="background:#B3261E;color:#fff">
 <a href="https://www.valleyoftearsgravel.com/" target="_blank" rel="noopener" class="c" style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;padding:16px 24px;color:#fff;text-decoration:none">
@@ -77,6 +81,9 @@ a{color:#111}a:hover{color:#B3261E}
 <div class="row"><span class="k bc">Bike racing</span><span class="v">Crits, road races, gravel and stage races. The race call, the stories behind the riders, the podium.</span></div>
 <div class="row"><span class="k bc">Running &amp; triathlon</span><span class="v">Start line to finish line for running races, triathlons and community events.</span></div>
 <div class="row"><span class="k bc">Emcee</span><span class="v">Festivals, galas, sponsor stages. Sound system included.</span></div>
+<p class="bc" style="margin:36px 0 10px;font-weight:700;font-size:20px;letter-spacing:.08em;color:#B3261E">On the mic in 2026</p>
+<p style="margin:0 0 10px;font-size:22px;line-height:1.4">Fifteen events, from Philadelphia to Mallorca.</p>
+<p style="margin:0;font-size:20px;line-height:1.6"><span style="white-space:nowrap">Philadelphia Cycling Classic,</span> <span style="white-space:nowrap">Levi&rsquo;s GranFondo,</span> <span style="white-space:nowrap">Breck Epic,</span> <span style="white-space:nowrap">Truckee Tahoe Gravel,</span> <span style="white-space:nowrap">Stetina&rsquo;s Paydirt,</span> <span style="white-space:nowrap">Pikes Peak APEX,</span> <span style="white-space:nowrap">Boulder Cup,</span> <span style="white-space:nowrap">Zwift Community Live,</span> <span style="white-space:nowrap">Salty Lizard,</span> <span style="white-space:nowrap">Wild Horse,</span> <span style="white-space:nowrap">The Skirmish,</span> <span style="white-space:nowrap">Rock Cobbler,</span> <span style="white-space:nowrap">Pace Bend,</span> <span style="white-space:nowrap">Old Man Winter Rally,</span> <span style="white-space:nowrap">Summer Vibes Rally.</span></p>
 <p class="bc" style="margin:36px 0 10px;font-weight:700;font-size:20px;letter-spacing:.08em;color:#B3261E">Races I've called</p>
 <ul style="margin:0;padding:0;list-style:none;font-size:22px;line-height:1.6">
 <li>UCI Road World Championships, Richmond</li>
@@ -107,57 +114,12 @@ a{color:#111}a:hover{color:#B3261E}
 <div class="c">
 <h2 class="bc" style="margin:0 0 18px;font-weight:800;font-size:clamp(48px,5.5vw,76px);line-height:.9;border-bottom:2px solid #111;padding-bottom:18px">Stories from the mic</h2>
 <p style="margin:0 0 34px;font-size:21px;font-style:italic;color:#555049">The history of my announcing, one story at a time</p>
-<article id="where-it-all-started" style="display:flex;flex-wrap:wrap;gap:16px 72px;padding-bottom:56px;margin-bottom:44px;border-bottom:1px solid #B9B1A2">
-<div style="flex:1 1 340px;min-width:0">
-<p class="bc" style="margin:0 0 10px;font-weight:700;font-size:20px;letter-spacing:.08em;color:#B3261E">No. 1 &middot; Boulder, 1981</p>
-<h3 class="bc" style="margin:0;font-weight:800;font-size:44px;line-height:.95">Where it all started</h3>
-<figure style="margin:22px 0 8px"><img src="story-boulder-1981.jpg" width="751" height="992" loading="lazy" alt="Dave Towle as a boy with his arm around Soviet rider Oleg Logvin at the 1981 Coors Classic in Boulder" style="display:block;width:100%;height:auto"><figcaption style="margin-top:8px;font-size:17px;line-height:1.3;font-style:italic;color:#555049">With Oleg Logvin at the Coors Classic, Boulder, 1981</figcaption></figure>
+<div class="cards">
+<a class="card" id="where-it-all-started" href="/stories/where-it-all-started/"><span class="pic"><img src="story-boulder-1981.jpg" width="751" height="992" loading="lazy" alt="Dave Towle as a boy with his arm around Soviet rider Oleg Logvin at the 1981 Coors Classic in Boulder" style="object-position:50% 30%"></span><span class="ct"><span class="cn bc">No. 1 &middot; Boulder, 1981</span><span class="ch bc" role="heading" aria-level="3">Where it all started</span><span class="cx">I grew up a couple of blocks from the Coors Classic race office. In 1981 the Soviets came.</span><span class="cr">Read the story</span></span></a>
+<a class="card" id="how-i-got-the-mic" href="/stories/how-i-got-the-mic/"><span class="pic yr bc" aria-hidden="true">2002</span><span class="ct"><span class="cn bc">No. 2 &middot; Breckenridge, 2002</span><span class="ch bc" role="heading" aria-level="3">How I got the mic</span><span class="cx">The scheduled announcer couldn&rsquo;t make it. I had never announced a real bike race.</span><span class="cr">Read the story</span></span></a>
+<a class="card" id="the-top-of-taylor-street" href="/stories/the-top-of-taylor-street/"><span class="pic"><img src="story-san-francisco.jpg" width="500" height="375" loading="lazy" alt="Dave Towle with a microphone, leaning toward the riders as they crest a steep hill at the San Francisco Grand Prix" style="object-position:45% 50%"></span><span class="ct"><span class="cn bc">No. 3 &middot; San Francisco, 2003</span><span class="ch bc" role="heading" aria-level="3">The top of Taylor Street</span><span class="cx">The city was an amphitheater and the riders were gladiators.</span><span class="cr">Read the story</span></span></a>
+<a class="card" id="half-an-hour-with-james-brown" href="/stories/half-an-hour-with-james-brown/"><span class="pic"><img src="story-james-brown.jpg" width="400" height="600" loading="lazy" alt="Dave Towle on stage with James Brown at the start of the 2006 Tour de Georgia in Augusta" style="object-position:50% 12%"></span><span class="ct"><span class="cn bc">No. 4 &middot; Augusta, 2006</span><span class="ch bc" role="heading" aria-level="3">Half an hour with James Brown</span><span class="cx">&ldquo;You have the power,&rdquo; he told me. He said it multiple times.</span><span class="cr">Read the story</span></span></a>
 </div>
-<div class="story" style="flex:999 1 520px;min-width:0">
-<p>I was incredibly lucky growing up in Boulder, Colorado. We lived just a couple of blocks from the Coors Classic race office, so as a kid I got to meet people like Eddy Merckx, along with the greatest American cyclists of the time and the people working in the sport.</p>
-<p>In 1981 the Soviets came. Back when there was a real division between professional and amateur racing, theirs was the strongest amateur team in the world. They had won both road events at the Moscow Olympics the year before. Sergei Sukhoruchenkov had the gold medal from the road race. The man in the photo with me is Oleg Logvin, who won his gold in the 100-kilometer team time trial.</p>
-<p>Greg LeMond won the overall that year, but the Soviets dominated behind him. They finished second, third and fourth.</p>
-<p>It was an incredibly impactful time in my life, and this photo brings back so many amazing memories. It all starts somewhere.</p>
-</div>
-</article>
-<article id="how-i-got-the-mic" style="display:flex;flex-wrap:wrap;gap:16px 72px;padding-bottom:56px;margin-bottom:44px;border-bottom:1px solid #B9B1A2">
-<div style="flex:1 1 340px;min-width:0">
-<p class="bc" style="margin:0 0 10px;font-weight:700;font-size:20px;letter-spacing:.08em;color:#B3261E">No. 2 &middot; Breckenridge, 2002</p>
-<h3 class="bc" style="margin:0;font-weight:800;font-size:44px;line-height:.95">How I got the mic</h3>
-</div>
-<div class="story" style="flex:999 1 520px;min-width:0">
-<p>I was a bike mechanic working race staff when Saturn put me on its Cyber Bike program, where I learned how to talk to a crowd. On August 10, 2002, the scheduled announcer couldn't make it to the finish of the Saturn Cycling Classic in Breckenridge. I already worked for Saturn, so they handed me the job. I had never announced a real bike race.</p>
-<p>Chris Wherry won that day, three days after his father died. I knew the Wherry family, so I could tell that story the way it deserved to be told, to more than 10,000 people.</p>
-<p>I called local cyclocross that fall. The next year, the people starting the Tour de Georgia heard about that day in Breckenridge and hired me. I also went back to the San Francisco race I'd worked for Cyber Bike, this time as the announcer on the Taylor Street climb. I've been on the mic ever since.</p>
-</div>
-</article>
-<article id="the-top-of-taylor-street" style="display:flex;flex-wrap:wrap;gap:16px 72px;padding-bottom:56px;margin-bottom:44px;border-bottom:1px solid #B9B1A2">
-<div style="flex:1 1 340px;min-width:0">
-<p class="bc" style="margin:0 0 10px;font-weight:700;font-size:20px;letter-spacing:.08em;color:#B3261E">No. 3 &middot; San Francisco, 2003</p>
-<h3 class="bc" style="margin:0;font-weight:800;font-size:44px;line-height:.95">The top of Taylor Street</h3>
-<figure style="margin:22px 0 8px"><img src="story-san-francisco.jpg" width="500" height="375" loading="lazy" alt="Dave Towle with a microphone, leaning toward the riders as they crest a steep hill at the San Francisco Grand Prix" style="display:block;width:100%;height:auto"><figcaption style="margin-top:8px;font-size:17px;line-height:1.3;font-style:italic;color:#555049">Getting close to the action at the San Francisco Grand Prix</figcaption></figure>
-</div>
-<div class="story" style="flex:999 1 520px;min-width:0">
-<p>This was a big one. The San Francisco Grand Prix was a huge race. The only thing comparable was the race in Philadelphia, and I&rsquo;ll get to that one later. At that point it was the biggest thing that had ever happened to me, and San Francisco did not let us down.</p>
-<p>Jeff Roake and Michael Aisner, the two established announcing talents of the time, had the main stage. Richard Fries was over on Fillmore, and I was at the top of Taylor Street. I felt like we were the future of the sport, and I was right.</p>
-<p>The city was an amphitheater and the riders were gladiators. I wasn&rsquo;t on the main stage, but it was my first really big stage, and it was the kind of day that stays with you for the rest of your life.</p>
-<p>Dana Albert was up there with me. We grew up together in Boulder. He was around for all of the Coors Classic days, and we raced in the Red Zinger Mini Classic. He wrote about that day, and <a href="https://www.albertnet.us/2018/08/from-archives-san-francisco-grand-prix_23.html" target="_blank" rel="noopener" style="color:#B3261E">his story is worth reading</a>.</p>
-</div>
-</article>
-<article id="half-an-hour-with-james-brown" style="display:flex;flex-wrap:wrap;gap:16px 72px">
-<div style="flex:1 1 340px;min-width:0">
-<p class="bc" style="margin:0 0 10px;font-weight:700;font-size:20px;letter-spacing:.08em;color:#B3261E">No. 4 &middot; Augusta, 2006</p>
-<h3 class="bc" style="margin:0;font-weight:800;font-size:44px;line-height:.95">Half an hour with James Brown</h3>
-<figure style="margin:22px 0 8px"><img src="story-james-brown.jpg" width="400" height="600" loading="lazy" alt="Dave Towle on stage with James Brown at the start of the 2006 Tour de Georgia in Augusta" style="display:block;width:100%;height:auto"><figcaption style="margin-top:8px;font-size:17px;line-height:1.3;font-style:italic;color:#555049">With James Brown at the Tour de Georgia start, Augusta, 2006</figcaption></figure>
-</div>
-<div class="story" style="flex:999 1 520px;min-width:0">
-<p>The James Brown story is surreal, even in the telling. It was April 2006, and the Tour de Georgia was starting in Augusta, his hometown. He was in the final year of his life, but still performing and touring.</p>
-<p>He came to start the stage, and he spent about half an hour with me that morning. The way the riders responded to him, and the way the staff responded to him, was absolutely incredible.</p>
-<p>I got to stand next to one of the most famous people on planet Earth for half an hour, and somehow he picked me out to connect with.</p>
-<p>&ldquo;You have the power,&rdquo; he told me. He said it multiple times. I will never forget those words, or what happened that day. It was one of the coolest things ever.</p>
-<p>It all happened so fast, at the beginning of my announcing career. I thought this kind of stuff was just going to happen every day.</p>
-</div>
-</article>
 </div></section>
 
 <section id="photos" aria-label="Photos" style="padding:0 24px 80px">
